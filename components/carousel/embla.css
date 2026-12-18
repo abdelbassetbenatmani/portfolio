@@ -67,7 +67,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  @apply bg-theme
+  background-color: var(--color-theme);
 }
 .embla__button:disabled {
   color: var(--detail-high-contrast);

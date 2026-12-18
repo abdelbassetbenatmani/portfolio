@@ -10,7 +10,7 @@ import { OrbitingCirclesDemo } from "./magicui/ObitingCircle";
 
 const Hero = () => {
   const downloadCV = () => {
-    window.open("/Abdelbasset_resume.pdf", "_blank");
+    window.open("/abdelbasset_benatmani_cv.pdf", "_blank");
   };
 
   return (
@@ -21,21 +21,21 @@ const Hero = () => {
           <SubTitle>Abdelbasset Benatmani</SubTitle>
           <h1 className="text-white uppercase my-3 text-3xl  xl:text-7xl lg:leading-normal font-extrabold">
             <span className="text-white">Hi, {" I'm Abdelbasset "} </span>
-            <br></br>
-            <span className="text-theme">{" I'm a "}</span>{" "}
-            <TypeAnimation
-              sequence={["Web Developer", 1000, "Full Stack", 1000]}
-              wrapper="span"
-              speed={50}
-              repeat={Infinity}
-              className="text-theme"
-            />
+            {/* nowrap + sized to fit the longest role, so typing never adds a line */}
+            <span className="block whitespace-nowrap text-theme text-xl sm:text-3xl xl:text-5xl">
+              {"I'm a "}
+              <TypeAnimation
+                sequence={["Frontend Engineer", 1000, "Next.js Dev", 1000, "AI Integrator", 1000]}
+                wrapper="span"
+                speed={50}
+                repeat={Infinity}
+              />
+            </span>
           </h1>
           <p>
-            I'm a full stack web developer with a passion for building beautiful websites. Skilled in
-            JavaScript,Nextjs, React, and Node.js, I enjoy solving complex problems and creating user-friendly
-            solutions. My goal is to create web applications that meet client needs and provide an enjoyable
-            user experience.
+            I'm a Frontend Engineer with 3 years of experience building web apps in React, Next.js and
+            TypeScript, from cloud consoles and booking platforms to AI chat tools. I turn Figma designs into
+            fast, accessible products and can own the whole frontend, from first setup to production.
           </p>
           <div className="flex flex-col lg:flex-row gap-4 mt-6">
             <Link href="#contact">

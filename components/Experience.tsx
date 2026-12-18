@@ -3,29 +3,61 @@ import SubTitle from "./SubTitle";
 const Experience = () => {
   const experiences = [
     {
-      title: " Full stack developer",
+      title: "Frontend Engineer",
+      company: "Armonika Cloud",
+      location: "REMOTE",
+      period: "JUL 2025 - PRESENT",
+      type: "FULL TIME",
+      description: "Only frontend engineer on a cloud management console, built from scratch with Next.js 16, React 19 and TypeScript. I own the architecture, design system and state management, and agree on API contracts with the backend engineers.",
+      achievements: [
+        "Designed the architecture with Feature-Sliced Design, so 30+ product modules follow one clear structure.",
+        "Delivered the main services: compute, storage, networks, load balancers, VPN, firewall, databases, Kubernetes.",
+        "Created a library of 80+ UI components with shadcn/ui, including dark mode, design tokens, a command palette and virtualized tables for large data.",
+        "Put server tools in the browser: an SSH terminal (xterm.js), a code editor (Monaco) and a network map (React Flow).",
+        "Developed a one-click deploy flow connected to GitHub, GitLab and Bitbucket through OAuth.",
+        "Added live notifications over WebSockets (Centrifugo) and monitoring dashboards with Recharts.",
+        "Built the business side of the console: billing, wallet, PDF invoices, quotas and role-based access (RBAC).",
+      ],
+    },
+    {
+      title: "Full Stack Developer",
       company: "QuikQuery",
       location: "REMOTE",
-      period: "Oct 2024 - PRESENT",
-      type: "PART TIME",
-      description: "**QuikQuery** is a Retrieval-Augmented Generation (RAG) as a Service platform that enables users to effortlessly extract information from their documents through semantic search and natural language queries. It supports a wide range of data sources, including PDFs, Google Docs, Excel/CSV files, Notion, Confluence, and web URLs. With features like intent detection, metadata filtering, and a powerful API, QuikQuery makes it easy to build intelligent document-based workflows. It also offers seamless integrations such as a web widget for embedding on websites and Slack integration for internal team access."
+      period: "OCT 2024 - AUG 2025",
+      type: "CONTRACT · PART TIME",
+      description: "Owned AI features, admin dashboards and internal tools from design to production, using Next.js and OpenAI.",
+      achievements: [
+        "Designed an AI chat widget that can be embedded in other websites and products.",
+        "Integrated Notion, Google Drive, Confluence and Zendesk, so teams can use their knowledge in one place.",
+        "Wrote AWS Lambda services for the backend and improved frontend performance.",
+      ],
     },
     {
       title: "Frontend Developer",
       company: "Elmintad",
       location: "REMOTE",
-      period: "MAR 2024 - DEC 2024",
+      period: "MAR 2024 - NOV 2024",
       type: "FULL TIME",
-      description: "**Elmintad** is a Turkish travel platform that offers a seamless and user-friendly experience for planning and booking trips online. It allows users to explore a variety of travel options, including guided tours, custom itineraries, and local experiences across Turkey. Through its website, customers can browse destinations, view trip details, and make reservations with ease. Elmintad simplifies the travel booking process by combining intuitive design with reliable service, making it an ideal choice for both domestic and international travelers looking to discover the rich culture and landscapes of Turkey."
+      description: "Built most of the frontend for Next.js websites and a booking platform, and made the main technical decisions.",
+      achievements: [
+        "Developed the hotel reservation and transportation booking flows, from Figma design to release.",
+        "Chose the frontend structure and created shared components used across pages.",
+        "Set up SEO and responsive layouts for all screen sizes.",
+        "Ran integration tests on the booking flows before release.",
+      ],
     },
     {
-      title: "Full stack developer",
+      title: "Full Stack Developer",
       company: "MyFloraboard",
       location: "REMOTE",
       period: "JAN 2024 - MAR 2024",
-      type: "Full TIME",
-      description: "MyFloraboard is a specialized platform designed to streamline and simplify the organization of plant libraries for florists, garden centers, and landscape professionals. It offers an intuitive and visually engaging interface that allows users to create dynamic plant catalogs with rich imagery and detailed metadata. With advanced filtering tools, users can quickly sort and browse through plant collections based on categories such as species, color, seasonality, and availability. The platform enhances productivity by reducing manual catalog management and enabling more efficient planning, presentation, and communication with clients or teams. MyFloraboard is ideal for professionals looking to maintain a well-structured, visually appealing, and easily accessible digital plant library."
-    }
+      type: "CONTRACT · FULL TIME",
+      description: "Took over an old codebase and led the frontend part of a full product redesign.",
+      achievements: [
+        "Planned and completed the move from old code to separate modules, so new features are easier to add.",
+        "Rebuilt the interface with semantic HTML, better accessibility and layouts that work on mobile and desktop.",
+      ],
+    },
   ];
 
   return (
@@ -53,11 +85,16 @@ const Experience = () => {
             </div>
             <div className="text-slate-200 md:col-span-3">
               <h3 className="text-2xl font-semibold mb-3 text-white">
-                About Company
+                Key achievements
               </h3>
-              <p className="text-sm leading-relaxed">
+              <p className="text-sm leading-relaxed mb-3">
                 {experience.description}
               </p>
+              <ul className="list-disc pl-5 space-y-1 text-sm leading-relaxed">
+                {experience.achievements.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
             </div>
           </div>
         ))}

@@ -60,47 +60,6 @@ const projectsList: ProjectCardProps[] = [
     ],
   },
   {
-    title: "File Converter (Images and videos)",
-    description:
-      "I created a file converter that allows users to convert images and videos to different formats. The app supports a wide range of formats, including PNG, JPEG, MP4, and AVI. Users can upload files from their local storage or provide a URL to convert files. The app also provides a download link for the converted files.",
-    image: "/projects/File-converter/file-converter-1.jpeg",
-    link: "https://file-converter-alpha.vercel.app/",
-    tags: ["Nextjs", "Tailwindcss", "Typescript","@ffmpeg/ffmpeg"],
-    githubLink: "https://github.com/abdelbassetbenatmani/file-converter",
-    slides: [
-      "/projects/File-converter/file-converter-1.jpeg",
-      "/projects/File-converter/file-converter-2.jpeg",
-
-    ],
-  },
-  {
-    title: "Cars Show case Website",
-    description:
-      "I created a car showcase website using Nextjs and Tailwindcss. The website showcases a collection of cars with detailed information about each car. Users can view images, specifications, and features of each car.",
-    image: "/projects/Cars-showcase/cars-showcase-1.png",
-    link: "https://cars-showcase-gray-ten.vercel.app/",
-    tags: ["Nextjs", "Tailwindcss", "Typescript","HeadlessUi"],
-    githubLink: "https://github.com/abdelbassetbenatmani/Cars-showcase",
-    slides: [
-      "/projects/Cars-showcase/cars-showcase-1.png",
-      "/projects/Cars-showcase/cars-showcase-2.png",
-
-    ],
-  },
-  {
-    title: "My Portfolio Website Version 1",
-    description:
-      "I created a portfolio website using Nextjs and Tailwindcss. The website showcases my projects, skills, and experience. Users can view my work, contact me, and learn more about my background.",
-    image: "/projects/Portfolio/portfolio-1.png",
-    link: "https://abdelbasset-portfolio.vercel.app/",
-    tags: ["Nextjs", "Tailwindcss", "Typescript"],
-    githubLink: "https://github.com/abdelbassetbenatmani/Abdelbasset-portfolio",
-    slides: [
-      "/projects/Portfolio/portfolio-1.png",
-      "/projects/Portfolio/portfolio-2.png",
-    ],
-  },
-  {
     title: "Full Ecommerce Backend API",
     description:
       "I created a full ecommerce backend API using Nodejs, Express.js, and MongoDB. The API supports user authentication, product management, order processing, and payment processing. It also provides detailed analytics and reporting features for store owners.",
