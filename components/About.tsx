@@ -9,7 +9,7 @@ import Link from "next/link";
 import { InfinityIcon } from "lucide-react";
 
 const cardsItems = [
-  { title: "3+", subtitle: "experience" },
+  { title: "3", subtitle: "experience" },
   { title: "20", subtitle: "projects" },
 ];
 

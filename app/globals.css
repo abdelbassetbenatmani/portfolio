@@ -234,7 +234,3 @@ body {
     @apply bg-background text-foreground;
   }
 }
-
-@reference theme {
-  background: var(--color-theme);
-}

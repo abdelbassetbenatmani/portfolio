@@ -51,8 +51,7 @@ const ProjectDialog = ({ description, image, link, title, tags, githubLink,slide
                           alt={title}
                           width={500}
                           height={420}
-                          objectFit="cover"
-                          className="rounded-lg"
+                          className="rounded-lg object-cover"
                         />
                       </div>
                     )}
